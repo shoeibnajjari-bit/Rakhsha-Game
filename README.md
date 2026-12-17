@@ -10,22 +10,23 @@ An original third-person, single-player open-world fantasy RPG inspired by the l
 
 - **Project name:** Rakhsha Game
 - **Playable protagonist in Version 1:** Shoeib
-- **Shoeib's dragon:** Rakhsha
-- **Shoeib's love interest:** Roshanak (رشنک)
+- **Shoeib's dragon:** Rakhsha (رخشا), female
+- **Shoeib's love interest:** Roshanak (رشنک); English spelling in this repository: `Roshanak`
 - **Reserved future character/name:** Azarakhsh (آذرخش), potentially connected to Rakhsha in a later installment; not canon yet.
 - **Historical inspiration:** Cadusian lands and the southern Caspian / northern Iranian landscape, loosely inspired by the Achaemenid era. The story is fictional and avoids direct royal or imperial politics in Version 1.
-- **Camera:** Third-person, Red Dead-inspired framing, with adjustable distance and dedicated horse/dragon camera behavior.
+- **Camera:** Third-person, Red Dead-inspired framing, adjustable distance, with dedicated exploration/combat/horse/dragon camera behavior.
 - **Platform:** Windows PC first; keyboard/mouse and gamepad support are planned.
 - **Engine direction:** Godot 4.x, Compatibility renderer, subject to a hardware test before committing to production.
 
 ## Start here
 
-1. [Story Bible](docs/STORY_BIBLE.md) — narrative premise, cast, acts, mission outline, and ending.
-2. [Development Roadmap](docs/DEVELOPMENT_ROADMAP.md) — staged plan from zero to a presentable first release.
+1. [Story Bible](docs/STORY_BIBLE.md) — narrative premise, cast, five-act structure, mission outline, and ending.
+2. [Development Roadmap](docs/DEVELOPMENT_ROADMAP.md) — staged plan from zero to a presentable first release, including time estimates.
 3. [World Bible](docs/WORLD_BIBLE.md) — setting, geography, history, culture, and research rules.
-4. [Character Bible](docs/CHARACTER_BIBLE.md) — canonical cast and character/dragon design principles.
+4. [Character Bible](docs/CHARACTER_BIBLE.md) — canonical cast and dragon design principles.
 5. [Technical Design](docs/TECHNICAL_DESIGN.md) — engine, architecture, performance constraints, controls, and production pipeline.
 6. [AGENTS.md](AGENTS.md) — instructions for AI coding agents and future contributors.
+7. [Session Handoff](docs/SESSION_HANDOFF.md) — current verified state and next action.
 
 ## Repository structure
 
@@ -39,7 +40,8 @@ Rakhsha-Game/
 │   ├── DEVELOPMENT_ROADMAP.md
 │   ├── WORLD_BIBLE.md
 │   ├── CHARACTER_BIBLE.md
-│   └── TECHNICAL_DESIGN.md
+│   ├── TECHNICAL_DESIGN.md
+│   └── SESSION_HANDOFF.md
 ├── game/                 # Godot project will live here
 ├── assets/
 │   ├── characters/
