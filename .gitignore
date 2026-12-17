@@ -1,0 +1,43 @@
+# Godot generated/imported files
+.game/
+.import/
+.godot/
+export.cfg
+export_presets.cfg
+
+# Local builds and exports
+build/
+dist/
+exports/
+*.exe
+*.pck
+
+# Local editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs, temporary files, caches
+*.log
+*.tmp
+*.bak
+.cache/
+temp/
+tmp/
+
+# Local saves and user data
+user_data/
+saves/
+*.save
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
